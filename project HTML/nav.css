@@ -1,0 +1,85 @@
+body{
+    background-image: url(images/background\ image.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed ;
+    background-position: center;
+    background-size: cover;
+}
+
+h1{
+    text-align: center;
+}
+
+nav ul{
+    list-style-type: none;
+    background-color: blueviolet;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+
+}
+ nav a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+ }
+  
+ nav a:hover{
+    background-color: rgb(14, 224, 63);
+ }
+  
+ nav li{
+    float: left;
+ }
+
+ .subbutton{
+    background-color:0;
+    border-radius: 50px;
+ }
+
+.p{
+ color: light blue;
+}
+
+.btn {
+width: 4em;
+height: 2em;
+border-radius: 30em;
+font-size: 15px;
+font-family: inherit;
+border: none;
+position: relative;
+cursor: pointer;
+overflow: hidden;
+z-index: 1;
+box-shadow: 6px 6px 12px #eff1f4, -6px -6px 12px #f1f3f4;
+}
+
+.btn::before {
+content: '';
+height: 3em;
+width: 0;
+border-radius: 30em;
+position: absolute;
+top: 0;
+left: 0;
+background-image: lianear-gradiant(to
+  right, #03fc03 2%, #fc037b 20%);
+transition: .5s ease;
+display: block;
+z-index: -2;
+}
+
+
+.btn:hover{
+   background-color: rgb(239, 8, 35);
+}
+
+
+
+
+
+
+
